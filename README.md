@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">👋 Olá, eu sou Eduardo!</h1>
 
-<!--
-**eduardo-lobo-cyber/eduardo-lobo-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  💻 Desenvolvedor Front-End<br/>
+  🚀 HTML, CSS e JavaScript<br/>
+  🌎 Vila Velha - ES, Brasil
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 Sobre mim
+
+- 🎯 Focado em construir interfaces, modernas e responsivas.  
+- 📚 Sempre aprendendo mais sobre front-end e boas práticas de código.  
+- 🤝 Aberto a oportunidades, feedbacks e colaboração em projetos.  
+
+---
+
+## 🌐 Meu [portfólio](https://eduardo-lobo-cyber.github.io/curriculo/)
+
+---
+
+## 🔧 Tecnologias que estudo
+
+- 🧱 HTML  
+- 🎨 CSS  
+- ⚙️ JavaScript  
+
+---
+
+## 📫 Como falar comigo
+
+- 💼 [LinkedIn] (www.linkedin.com/in/eduardo-lobo-567123376)
+- 📧 E-mail: eduardoliveiralobo@gmail.com  
+
+---
+
+⭐️ Se você curtiu meus projetos, sinta-se à vontade para deixar uma ⭐ nos repositórios!
